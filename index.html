@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camera</title>
+<!-- file css -->
+
+<!-- font awesome -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+<link rel="stylesheet" href="css/style.css">
+<!-- Link Swiper's CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+</head>
+<body>
+    <!-- header -->
+<header>
+    
+    <nav class="navbar bg-body-tertiary">
+        <div class="container">
+          <a class="navbar-brand"><img src="img/studio.png" alt=""></a>
+          <form class="d-flex " role="search">
+            <input class="form-control search" type="search" placeholder="Search" aria-label="Search">
+            <button class="btn btn-outline-success search-btn" type="submit">Search</button>
+          </form>
+<div class="cart-header">
+   
+    <div class="icon-cart" type="button" data-bs-toggle="offcanvas" data-bs-target="#demo">
+        
+        <i class="bi bi-bag"></i>
+        <span class="count-item">0</span>
+        
+    </div>
+
+    <div class="total-price">
+        <span class="ms-3 ">My Cart:</span>
+    <p class="ms-3 price-cart-head">$0</p>
+
+    </div>
+</div>
+
+
+
+        </div>
+      </nav>
+
+        <nav class="navbar navbar-expand-lg bg-body-tertiary nav-links">
+
+            
+            <div class="container links ">
+                <ul>
+                    <li class="active"><a href="">HOME</a></li>
+                    <li><a href="">ALL PRODUCTS</a></li>
+                    <li><a href="">ABOUT US</a></li>
+                    <li><a href="">CONTACT</a></li>
+                 </ul>
+                
+                 <div class="loging-signup">
+                    <a href="">login<i class="bi bi-box-arrow-in-right"></i></a>
+                   <a href="">sign up<i class="bi bi-person-fill-add"></i></a>
+                </div>
+            </div>
+            
+           
+          </nav>
+
+</header>
+
+<div class="offcanvas offcanvas-end   container " id="demo">
+    <div class="offcanvas-header">
+      <h3 class="offcanvas-title">My cart <span class="count-item-cart">(0Item in cart)</span></h3>
+
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"></button>
+    </div>
+   
+   
+    <div class="offcanvas-body items-in-cart container">
+     
+
+
+      </div>
+      <div class="bottom-cart container">
+  <div class="total">
+      <p>Cart subtotal</p>
+      <p class="price-cart-total">$0</p>
+  </div>
+      </div>
+      <div class="botton-cart container">
+          <a href="" class="btn-cart">Proceed to checkout</a>
+          <button  class="btn-cart trans-bg">shope more</button>
+      </div>
+    </div>
+    
+   <div class="sidebar ">
+   <div class="container">
+    <ul class="list-group slide-bar">
+        <li class="list-group-item"> <h2><i class="bi bi-list"></i>Shop by derparment</h2></li>
+        <li class="list-group-item"><a href="">An item</a></li>
+        <li class="list-group-item"><a href="">An item</a></li>
+        <li class="list-group-item"><a href="">An item</a></li>
+        <li class="list-group-item"><a href="">An item</a></li>
+        <li class="list-group-item"><a href="">An item</a></li>
+        <li class="list-group-item"><a href="">An item</a></li>
+        <li class="list-group-item"><a href="">An item</a></li>
+        <li class="list-group-item"><a href="">An item</a></li>
+        <li class="list-group-item"><a href="">An item</a></li>
+        <li class="list-group-item"><a href="">An item</a></li>
+        <li class="list-group-item"><a href="">An item</a></li>
+        <li class="list-group-item"><a href="">An item</a></li>
+        <li class="list-group-item"><a href="">An item</a></li>
+
+
+      </ul>
+      <!-- Swiper -->
+  <div class="slide-swp mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <a href="#"><img src="img/camera1.webp" alt=""></a>
+      </div>
+      <div class="swiper-slide">
+        <a href="#"><img src="img/camera2.webp" alt=""></a>
+      </div>
+      <div class="swiper-slide">
+        <a href="#"><img src="img/camera3.webp" alt=""></a>
+      </div>
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+   </div>
+   </div>
+ <section class="features">
+    <div class="container">
+        <div class="feature-item">
+<img src="img/features1.png" alt="">
+<div class="text">
+    <h4>Free Shipping</h4>
+    <p>Free Shipping on all order</p>
+</div>
+        </div>
+
+        <div class="feature-item">
+         <img src="img/features2.png" alt="">
+         <div class="text">
+        <h4>Free Shipping</h4>
+        <p>Free Shipping on all order</p>
+            </div>
+              </div>
+
+            <div class="feature-item">
+             <img src="img/features3.png" alt="">
+             <div class="text">
+               <h4>Free Shipping</h4>
+               <p>Free Shipping on all order</p>
+             </div>
+                   </div>
+
+
+        <div class="feature-item">
+          <img src="img/features4.png" alt="">
+            <div class="text">
+          <h4>Free Shipping</h4>
+         <p>Free Shipping on all order</p>
+         </div>
+             </div>
+
+     <div class="feature-item">
+ <img src="img/features5.png" alt="">
+        <div class="text">
+    <h4>Free Shipping</h4>        
+     <p>Free Shipping on all order</p>
+          </div>
+        </div>   
+
+    </div>
+ </section>
+
+<section class="bannar">
+    <div class="container">
+<div class="bannar-img">
+    <div class="classes-hover"></div>
+    <a href="#"></a>
+        <img src="img/cameragrop.jpg" alt="">
+</div>
+
+<div class="bannar-img">
+    <div class="classes-hover"></div>
+    <a href="#"></a>
+        <img src="img/flashgrop.webp" alt="">
+</div>
+
+<div class="bannar-img">
+    <div class="classes-hover"></div>
+    <a href="#"></a>
+        <img src="img/cameragrope2.png" alt="">
+</div>
+
+
+    </div>
+</section>
+
+<section class="slide slide-sale">
+    <div class="container">
+        <div class="sale-sec mySwiper">
+            <div class="top-slide">
+                <h2>on sale <span>product</span></h2>
+            </div>
+<div id="swiper_items_sale" class="products swiper-wrapper">
+    
+</div>
+<div class="swiper-button-next btn-swip"></div>
+
+<div class="swiper-button-prev btn-swip"></div>
+
+        </div>
+    </div>
+</section>
+
+
+
+<section class="bannar bannar-big">
+  <div class="container">
+<div class="bannar-img">
+  <div class="classes-hover"></div>
+  <a href="#"></a>
+      <img src="img/campixel.jpg" alt="">
+</div>
+
+<div class="bannar-img">
+  <div class="classes-hover"></div>
+  <a href="#"></a>
+      <img src="img/eos.jpg" alt="">
+</div>
+
+
+
+  </div>
+</section>
+
+<section class="slide slide-product">
+  <div class="container">
+    <div class="top-slide">
+      <h2>Camera & Tools <span>products</span></h2>
+  </div>
+<div class="slide-with-img">
+  <div class="categ-img">
+    <a href=""><img src="img/nikonads.png" alt=""></a>
+  </div>
+
+<div class="product-swip mySwiper">
+<div class="products other-product-swiper swiper-wrapper" id="other-product-swiper">
+
+</div>
+<div class="swiper-button-next btn-swip"></div>
+
+<div class="swiper-button-prev btn-swip"></div>
+
+</div>
+
+
+</div>
+
+      
+  </div>
+</section>
+
+<section class="slide slide-product">
+  <div class="container">
+    <div class="top-slide">
+      <h2>Camera & Tools <span>products</span></h2>
+  </div>
+<div class="slide-with-img">
+  
+<div class="product-swip mySwiper">
+<div class="products other-product-swiper swiper-wrapper" id="other-product-swiper2">
+
+</div>
+<div class="swiper-button-next btn-swip"></div>
+
+<div class="swiper-button-prev btn-swip"></div>
+
+</div>
+
+<div class="categ-img">
+  <a href=""><img src="img/ads.jfif" alt=""></a>
+</div>
+
+</div>
+
+      
+  </div>
+</section>
+
+<section class="bannar">
+  <div class="container">
+<div class="bannar-img">
+  <div class="classes-hover"></div>
+  <a href="#"></a>
+      <img src="img/sony camera.jfif" alt="">
+</div>
+
+<div class="bannar-img">
+  <div class="classes-hover"></div>
+  <a href="#"></a>
+      <img src="img/ring.webp" alt="">
+</div>
+
+<div class="bannar-img">
+  <div class="classes-hover"></div>
+  <a href="#"></a>
+      <img src="img/camcanon.jfif" alt="">
+</div>
+
+
+  </div>
+</section>
+
+<div class="newsletter">
+<div class="container">
+  <div class="text">
+<img src="img/newsletter.png" alt="">
+<div class="content">
+  <h4>sign up newsletter</h4>
+  <p>Get email updates about our latest shop...and recive</p>
+  <h6>$30 Coupon For Shopping</h6>
+</div>
+  </div>
+  <form action="" class="newsletter-form">
+<input type="email" placeholder="Enter your email here...">
+<button type="submit">submit</button>
+  </form>
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- .links ul{
+    display: flex;
+    gap: 40px;
+    font-weight: 600;
+    text-bg-dark
+    
+   
+} 
+///////////////////
+ id:  0,
+      img:   "img/Nikon-Z5-Mirrorless-Camera.webp",
+      img_hover:  "img/Nikon-D850.webp",
+      name:   "Original Mobile Android Dual SIM Smart Phone G3",
+      price:    185,
+      old_price:  225
+
+///////////////////////
+
+.search input{
+    border:solid 2px var(--main-color) ;
+    border-radius:2px ;
+    padding: 5px;
+   
+
+    outline: none;
+ 
+}
+.search button{
+   
+    border-radius:2px ;
+    border:solid 2px var(--main-color) ;
+
+    background-color:var(--main-color) ;
+    
+    width: 100px;
+}
+
+
+
+-->
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  
+ 
+<script src="js/swiper.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+<script src="js/items_home.js"></script>
+</body>
+</html>

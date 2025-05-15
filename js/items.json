@@ -1,0 +1,127 @@
+ [
+    {
+      "id": 0,
+      "img": "img/Nikon-Z5-Mirrorless-Camera.webp",
+      "img_hover": "img/nikon zfc.jpg",
+      "name": "Nikon D7500 Digital SLR Camera, 20.9 MP, Black",
+      "price": 185,
+      "old_price": 225
+    },
+    {
+      "id": 1,
+      "img": "img/rabel eos sl3.webp",
+      "img_hover": "img/rabl1.jpg",
+      "name": "Canon EOS Rebel T100 / 4000D DSLR Camera (w/ 18-55 III)",
+      "price": 100,
+      "old_price": 120
+    },
+    {
+      "id": 2,
+      "img": "img/nikonbtary1.jpg",
+      "img_hover": "img/nikonbatery2.jpg",
+      "name": "Nikon Battery For Cameras 1-1.5 Ampere",
+      "price": 140,
+      "old_price": 200
+    },
+    {
+      "id": 3,
+      "img": "img/cam3.webp",
+      "img_hover": "img/cam5.jpg",
+      "name": "Telephoto Zoom Lens for Canon SLR Cameras",
+      "price": 90,
+      "old_price": 110
+    },
+    {
+      "id": 4,
+      "img":"img/canonflash2.webp",
+      "img_hover":"img/canonflash1.webp" ,
+      "name": "Canon Speedlite 430EX II Flash for Canon Digital SLR",
+      "price": 350,
+      "old_price": 420
+
+    },
+    {
+      "id": 5,
+      "img": "img/bettary.jpg",
+      "img_hover": "img/bettary2.jpg",
+      "name": "lithium battery for digital camera and DSLR camera",
+      "price": 115,
+      "old_price": 235
+    },
+    {
+      "id": 6,
+      "img": "img/trypod.jpg",
+      "img_hover": "img/trypod5.jpg",
+      "name": "Silver WT 3110 trypod, For Photography",
+      "price": 225,
+      "old_price": 280
+    },
+    {
+      "id": 7,
+      "img": "img/boxphoto2.jpg",
+      "img_hover":"img/box photo.png" ,
+      "name": "8 PCS Backdrops Travor Photo Light Box 24x24 inch",
+      "price": 150,
+      "old_price": 200
+    },
+    {
+      "id": 8,
+      "img": "img/bagcam4.jpg",
+      "img_hover": "img/bagcan3.jpg",
+      "name": "Waterproof Camera Backpack Bag for canon - red",
+      "price": 180
+    },
+    {
+      "id": 9,
+      "img": "img/bagcam1.jpg",
+      "img_hover": "img/bagcam2.webp",
+      "name": "YingnuoST DSLR Camera Bag Photo Bag For Canon EOS",
+      "price": 300
+    },
+    {
+      "id": 10,
+      "img": "img/trypod3.webp",
+      "img_hover": "img/trypod4.jpg",
+      "name": "WAQAM 1.35m SLR Tripod Live Selfie Camera Bracket",
+      "price": 250
+    },
+    {
+      "id": 11,
+      "img": "img/camsony.jpg",
+      "img_hover": "img/camsony2.jpg",
+      "name": "Sony Alpha a6400 Mirrorless Camera: Compact APS-C Intercha",
+      "price": 120
+    },
+    {
+      "id": 12,
+      "img": "img/cleancamera1.jpg",
+      "img_hover": "img/cleancamera2.jpg",
+      "name": "Professional Camera Cleaning Kit for DSLR ",
+      "price": 90
+    },
+    {
+      "id": 13,
+      "img": "img/nikonpink1.jpg",
+      "img_hover": "img/nikonpink2.jpg",
+      "name": "NIKON 1 S1 MIRRORLESS CAMERA W/11-27.5MM PINK",
+      "price": 129
+    },
+    {
+      "id": 14,
+      "img": "img/interor1.jpg",
+      "img_hover": "img/grope of photography.jpg",
+      "name": "a group of photography equipment",
+      "price": 180
+    },
+    {
+      "id": 15,
+      "img": "img/lenses1.jpg",
+      "img_hover": "img/lenses2.jpg",
+      "name": "Camera lens Canon EF lens mount Görlitz Meyer-Optik Trioplan,gold plated",
+      "price": 60
+    }
+
+
+
+
+  ]
