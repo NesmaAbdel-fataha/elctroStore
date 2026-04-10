@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Electro Store</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+    <header>
+        <nav class="navbar bg-body-tertiary">
+            <div class="container top-header">
+                <a class="navbar-brand" href="index.html"><img src="img/studio.png" alt="Electro Store"></a>
+                <form class="d-flex" role="search">
+                    <input class="form-control search" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-success search-btn" type="submit">Search</button>
+                </form>
+                <div class="auth-header-link">
+                    <a href="register.html">Create account</a>
+                </div>
+            </div>
+        </nav>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary nav-links">
+            <div class="container links">
+                <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" data-menu-toggle>
+                    <i class="bi bi-list"></i>
+                </button>
+                <div class="nav-menu" data-menu-panel>
+                    <ul>
+                        <li><a href="index.html">HOME</a></li>
+                        <li><a href="index.html#swiper_items_sale">ALL PRODUCTS</a></li>
+                        <li><a href="index.html#about-store">ABOUT US</a></li>
+                        <li><a href="index.html#contact-store">CONTACT</a></li>
+                     </ul>
+                    
+                     <div class="loging-signup" data-auth-controls>
+                        <a href="login.html">login<i class="bi bi-box-arrow-in-right"></i></a>
+                       <a href="register.html">sign up<i class="bi bi-person-fill-add"></i></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page-main">
+        <section class="auth-section">
+            <div class="container">
+                <div class="auth-layout">
+                    <div class="auth-intro">
+                        <span class="auth-eyebrow">Welcome back</span>
+                        <h1>Sign in to continue shopping</h1>
+                        <p>Access your saved account details and continue exploring cameras, lighting, and accessories with the same store style you already have.</p>
+                        <div class="auth-points">
+                            <p><i class="bi bi-check-circle-fill"></i> Pure JavaScript form validation</p>
+                            <p><i class="bi bi-check-circle-fill"></i> Secure client-side session persistence</p>
+                            <p><i class="bi bi-check-circle-fill"></i> Responsive layout for mobile, tablet, and desktop</p>
+                        </div>
+                    </div>
+
+                    <div class="auth-card">
+                        <div class="auth-card-top">
+                            <h2>Login</h2>
+                            <p>Use your registered email and password.</p>
+                        </div>
+                        <div class="auth-feedback" data-auth-message aria-live="polite"></div>
+                        <form id="loginForm" class="auth-form" novalidate>
+                            <div>
+                                <label for="loginEmail">Email address</label>
+                                <input id="loginEmail" name="email" type="email" placeholder="name@example.com" required>
+                            </div>
+                            <div>
+                                <label for="loginPassword">Password</label>
+                                <div class="password-field">
+                                    <input id="loginPassword" name="password" type="password" placeholder="Enter your password" required minlength="6">
+                                    <button type="button" class="password-toggle" data-toggle-password="loginPassword" aria-label="Show password">
+                                        <i class="bi bi-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <button type="submit" class="auth-submit">Login</button>
+                        </form>
+                        <p class="auth-switch">New here? <a href="register.html">Create your account</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/auth.js"></script>
+</body>
+</html>
